@@ -1,3 +1,15 @@
+## Sprint 1
+
+### Vrijdag 27 November
+
+Het einde van sprint 1. Ik heb vandaag de Digal garden bijgewerkt en mijn voortgangsgesprek en retrospect gehad. Ik heb mijn zelfevaluatie en retrospective ingevuld deze les.
+Ik heb aan het einde van het de dag een feedback gesprek gehad met Vasilis. de conclusie die ik trek bij dit gesprek was dat ik mijn planning beter op orde moest krijgen, en alleen moest werken met de code die uitgereikt was door de docenten. Verder was hij wel enthousiast, maar er was nog weinig om te laten zien.
+
+Hieronder de opdracht van Charley met alle schetsen.
+![Restrospect-1](readme-images/cmd6retrospect1.HEIC)
+![Retrospect-3](readme-images/cmd6retrospect3.HEIC)
+![Zelfevaluatie](readme-images/cmd6zelfevaluatie.HEIC)
+
 ### Donderdag 26 november
 
 Vandaag heb ik mijn laatste voorbereidingen gedaan aan de retrospective. Ik moet heel eerlijk zijn in de learning log, dus dat zal ik ook zijn. Ik ben veelste laat begonnen met het schrijven in html en eigenlijk aangeven dat ik er geen bal van begrijp. Justus heeft me heel erg geholpen hirmee. Ik heb W3schools, webdev, en paar gemini searches gebruikt om de code beter te begrijpen. En eerlijk gezegd is het nog niet af, omdat het niet proper reageert maar ik heb wel wat gedaan, en daar ben ik al redelijk trots op. er valt nog veel te doen echter.
