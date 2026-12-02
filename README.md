@@ -1,6 +1,42 @@
+### Woensdag 2 december
+
+We hebben deze les een uitleg gehad over het tekenen van wireflows. Wireflows zijn een combinatie van een flow en een wireframe. Als opdracht hadden we naar Ryanairs website gekeken, omdat deze laatst erg opviel tijdens het kijken voor vakantie. Het belangrijkste patroon wat telkens terugkomt op de pagina is fake scarcity. Bij elke pagina staat er nadrukkelijk bij dat er nog een paar aanwezig zijn. Een tweede probleem wat opduikt tijdens het boeken zijn de extra kosten die er later nog bij komen.
+
+Ik heb hieronder zelf een schets gemaakt die deze problemen, en paar andere problemen proberen op te lossen.
+
+![Ryan-Air-Redesign](readme-images/CMD6-2darkpatternsredesign.HEIC)
+
+Tijdens de les hebben we besproken welke soorten handicaps je kunnen hinderen tijdens het surfen op het internet. We hebben meerdere testen gedaan waar we deze handicaps konden ervaren en een screenreader gebruikt.
+
+![Beperkingen-ervaren](readme-images/CMD6-2beperkingen-ervaren.HEIC)
+
+Wat is een wireflow en wat heb je er aan?
+Een wireflow is een combinatie tussen de flow van je website en de wireframe. Het zijn lofi schetsen van hoe je navigeert door je website.
+je maakt met deze schetsen duidelijk wat de beteknis van elk scherm.
+
+Wat zijn dark UX patterns? Geef drie voorbeelden...
+Dark patterns zijn patronen die voorkomen op websites die de gebruikers sturen in een kant wat wenselijk is voor de host, maar juist misleidend kan zijn voor de gebruiker.
+voorbeelden van Dark patterns zijn Fake scarcity zoals "er zijn nog 3 beschikbaar" Tweede voorbeeld zijn verborgen kosten. De website adverteert met 30 euro, maar er komt nog 20 euro bovenop inclusief 20 euro administratiekosten en 10 euro verzendkosten.
+het laatste voobeeld is Roach Motel, dat is het opzettelijk lastig maken van uitschrijven voor een service en of website.
+
+### Maandag 30 november
+
+De officiële start van de tweede blok. Dit blok gaan we ons vooral richten op de wetgeving die je moet kennen tijdens het ontwerpen van een website. De twee belangrijkste wetten zijn:
+
+De online privacy wet, ook wel De Algemene Verordening Gegevensbescherming (AVG)
+De Europese Toegankelijkheidswet (European Accessibility Act, EAA)
+
+We hebben besproken hoe bedrijven om moeten gaan met data en wat de belangrijkste onderdelen zijn van een cookie melding. Hiervoor hebben we de website van Volkskrant en Paradiso.
+
+![Cookie-Consent](readme-images/CMD6-2cookieconsent.heic)
+
+De conclusie die ik kan trekken is dat Volkskrant niet duidelijk genoeg is
+
+We hebben ook tijdens de les een presentatie gehad van Vasilis over verschillende HTML elementen en de functie daarvan. Toen hebben we ene opzet gedaan voor het formulier op onze website.
+
 ## Sprint 1
 
-### Vrijdag 27 November
+### Vrijdag 27 november
 
 Het einde van sprint 1. Ik heb vandaag de Digal garden bijgewerkt en mijn voortgangsgesprek en retrospect gehad. Ik heb mijn zelfevaluatie en retrospective ingevuld deze les.
 Ik heb aan het einde van het de dag een feedback gesprek gehad met Vasilis. de conclusie die ik trek bij dit gesprek was dat ik mijn planning beter op orde moest krijgen, en alleen moest werken met de code die uitgereikt was door de docenten. Verder was hij wel enthousiast, maar er was nog weinig om te laten zien.
@@ -110,7 +146,7 @@ Checkout
 
 ## Sprint 0
 
-## 13 november
+### 13 november
 
 Ik heb deze dag gewerkt aan Schetsen en Interactie gedaan. Ik heb eerst schetsen gedaan, omdat de Docent voor interactie afwezig was. Het schetsen was niet nieuw voor mij, omdat ik al een achtergrond heb in illustratie. Toch was het even fijn om aan de slag te gaan en paar regels mee te nemen. Wat ik meeneem van het schetsen is het maken van duidelijke omlijningen, en het belang van annotaties bij schetsen. Meeste schetsen hebben annotaties nodig, behalve als ze heel, heel goed zijn.
 
