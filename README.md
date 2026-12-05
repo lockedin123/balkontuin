@@ -1,3 +1,32 @@
+### Vrijdag 4 December
+
+We zijn deze les begonen met een HTML validator test. Ik was dus aan het coderen dus de errors die ik moest verbeteren hadden daar mee te maken.
+Een probleem was dat er een tag ontbrak in een Article tag. dit heb ik verbeterd totdat er geen fouten meer waren. Omdat ik nog bezig ben, en niet helemaal klaar. Ik zal deze test nog een keer runnen als ik meer code heb.
+
+![html-testen-op-bruibaarheid](readme-images/CMD6_2Htmlchecker.png)
+
+Ik heb ook kort gewerkt aan het aanpassen de code zodat het iets logischer is voor de beoordelingsgesprekken.
+
+**feedback gesprek Vasilis**
+Beperk de stsappn voor jezelf en werk in kleinerer iteraties, werk ook met andere gemotiveerde zodat je betere dingen kan bereiken.
+werk met mains ipv divs, en werk in articles. Werk van klein naar groot maar doe dat ook letterlijk. Werk het uit tot je tevreden bent.
+
+**feedback gesprek Barbara**
+Ik heb een nieuwe schets gemaakt voor mijn vormgeving, omdat ik niet tevreden was met mijn huidge vormgeving. Dit was omdat mijn vormgeving heel kitsch was, en de website ook nog niet heel mooi was. "Dat zorgde voor een überlelijk resultaaat". Barbara was enthousiast over mijn nieuwe richting maar vond het wel belangrijk om te focussen op de code.
+
+De website is responsive, maar verder heb ik ook nagedacht over hoe de grote versie er uit zou zien. Ik had bedacht om een het zijwaarts uit te lijnen. Ook heb ik mijn idee van de nav besproken waarin je makkelijk van vorige naar volgende kan gaan die je volgt tijdens het lezen op de website.
+Barbara stelde ook voor om horizontaal te scrollen. ik stelde toen voor om een horizontale layout te doen, maar om alsnog door te klikken via de nav.
+ze was groot fan van mijn concept.
+
+![Opzet-schetsen-Barbara](readme-images/CMD6-2Barbaraschetsen.HEIC)
+
+\*_Practicum Dialogs en Position_
+Tijdens het practica hebben we gewerkt aan de positie van elementen. Je hebt vijf versies: Position Absolute, Position fixed, Position Relative , Static en Sticky. Tijdens het gebruiken van position relative is het verstandig om te kiezen voor translate ipv position omdat dit zorgt voor minder.
+
+Position fixed en sticky zijn beide handig voor een cookie button, overlay etc. De sticky blijft op de positie in een grid maar volgt je mee zodra je voorbij de parent scrollt.
+
+![Practica-dialogs-en-positions](readme-images/CMD6_2Prpositions_dialogs.png)
+
 ### Woensdag 2 december
 
 We hebben deze les een uitleg gehad over het tekenen van wireflows. Wireflows zijn een combinatie van een flow en een wireframe. Als opdracht hadden we naar Ryanairs website gekeken, omdat deze laatst erg opviel tijdens het kijken voor vakantie. Het belangrijkste patroon wat telkens terugkomt op de pagina is fake scarcity. Bij elke pagina staat er nadrukkelijk bij dat er nog een paar aanwezig zijn. Een tweede probleem wat opduikt tijdens het boeken zijn de extra kosten die er later nog bij komen.
@@ -18,6 +47,13 @@ Wat zijn dark UX patterns? Geef drie voorbeelden...
 Dark patterns zijn patronen die voorkomen op websites die de gebruikers sturen in een kant wat wenselijk is voor de host, maar juist misleidend kan zijn voor de gebruiker.
 voorbeelden van Dark patterns zijn Fake scarcity zoals "er zijn nog 3 beschikbaar" Tweede voorbeeld zijn verborgen kosten. De website adverteert met 30 euro, maar er komt nog 20 euro bovenop inclusief 20 euro administratiekosten en 10 euro verzendkosten.
 het laatste voobeeld is Roach Motel, dat is het opzettelijk lastig maken van uitschrijven voor een service en of website.
+
+**Practicum 2 december**
+
+We hebben dit practicum gewerkt aan het maken van responsive grids. Dit verliep persoonlijk heel goeed, omdat het voor mezelf intuïtiever is dan de vorige methode. Ik heb de opdrachten gemaakt en doorwerkt in mijn website
+
+![Tompouce-responsive-grids](readme-images/CMD6-2Responsivegrids.png)
+![Vakantiefotos-responsive-grids](readme-images/CMD6-2Responsivegrids2.png)
 
 ### Maandag 30 november
 
