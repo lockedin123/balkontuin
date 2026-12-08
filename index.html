@@ -19,6 +19,10 @@
   </head>
 
   <body>
+    <header>
+      <h1>Digital garden van Mattijs</h1>
+    </header>
+
     <nav class="menu">
       <a href="#">📹</a>
       <a href="#">←</a>
@@ -27,16 +31,15 @@
       <a href="#">🔳</a>
     </nav>
 
-    <header>
-      <h1>Digital garden van Mattijs</h1>
-    </header>
-
     <main>
       <article>
         <img
           src="images/CMD6Freddylucia.jpg"
           alt="GTA 6 Meme, met een bange Freddy Fazbear"
         />
+      </article>
+
+      <article>
         <h2>GTA6 Ultimate edition vs Real Life</h2>
         <p>GTA 6, Popcultuur, Politiek, "In real life"</p>
         <p>
@@ -52,7 +55,7 @@
       </article>
 
       <article>
-        <h2>Titel van het tweede artikel</h2>
+        <h2>wat wilt de artiest vertellen?</h2>
         <p>
           November 2026 neemt veel met zich mee. Veel mensen hebben het lastig
           door de inflatie en zullen spreken van een economische recessie. Beide
@@ -104,11 +107,33 @@
           name="access_key"
           value="4b395f0e-3b4f-4eb6-aaa7-e4793f2c642e"
         />
-        <input type="text" name="name" required />
-        <input type="email" name="email" required />
-        <textarea name="message" required></textarea>
-        <button type="submit">Submit</button>
+
+        <fieldset>
+          <label>
+            Voornaam
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email adres
+            <input type="email" name="email" required />
+          </label>
+          Jouw bericht.
+          <textarea name="message" required></textarea>
+        </fieldset>
       </form>
+
+      <fieldset>
+        <label>
+          <input type="checkbox" />
+          Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook maar
+          wil voor welke prijs dan ook, voor altijd.
+        </label>
+        <label>
+          <input type="checkbox" checked />
+          Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+        </label>
+        <button type="submit">indienen</button>
+      </fieldset>
     </footer>
   </body>
 </html>

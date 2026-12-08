@@ -1,14 +1,79 @@
+### Maandag 7 December
+
+Aan het begin van de week zijn we begonnen met de tweede biweekly geek,
+die ging over het handhaven van de wetgeving op het web. Wie beschermt ons namelijk van foute informatie?
+We hebben gesproken over de Digital services act (DSA). We hebben zoals de eerste les wederom weer bijvragen bedacht
+en onderzoeksmethodes toegelicht. zie deze hieronder.
+
+![Bi-weekly-geek-Welke-vragen-hebben-we](readme-images/CMD6-2biweeklygeek1.JPG)
+![Bi-weekly-geek-Onderzoeksmethoden](readme-images/CMD6-2biweeklygeek2.JPG)
+
+We gingen toen weer testen op toegankelijkheid. Testen met een screenreader ging redelijk maar er zijn wel paar
+verbeteringspunten om aan te werken:
+
+Schrijf tekst onder de iconen (emoji's) die ik momenteel gebruik als navigatie. Er is een bepaalde modus op
+de screen reader waardoor hij niet de gehele tekst voorleest maar slechts gedeeltes. Verder moet ik er op
+letten dat sommige elementen van de tekst een Engelse uitspraak hebben dus daarom ook een Engels lang element moet hebben.
+
+Testen van de hoverstate heb ik bevonden dat er wel een fijne logische hoverstate is, maar het is nog niet bij alles
+custom en eigen. dat moet ik nog aanpassen en aan sleutelen.
+
+WCAG TEST
+Tijdens het testen moest ik nog een paar dingen upgraden namelijk het valideren van mijn HTML.
+Ik ben paar tags vergeten dus ik heb dat meteeen rechtgetrokken.
+
+Heel eerlijk begreep ik wel al veel van de vragen die er stonden, echter was
+het soms gewoon het geval dat sommige vragen niet toepasselijk waren voor mijn situatie
+
+**Checkout**
+
+Waar staat WCAG en A11y voor?
+
+WCAG staat voor Web Content Accesibility Guidelines en stellen de norm voor toegankelijkehied op het web.
+Deze wetten worden gehandhaaft en dient gevolgd te worden door organisaties met een website.
+Deze officiële teksten zijn best langdradig, ingewikkeld en tekstueel. het A11y project zorgt er dus voor
+dat deze wetten wordden omgezet in een simpelere checklist. Ook weet ik dat a11y staat voor trouw zijn aan, en
+Acessability als codeer grapje. Ik weet niet hoe dat vertaalt.
+
+Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader?
+Waarom? Waar moet je nog mee oefenen?
+
+Persoonlijk vind ik het werken met een screenreader het lastigste omdat je als ontwerper
+natuurlijk alles visueel ontwerpt, en daar hou je rekening mee. Een screenreader is in
+dat geval alles wat je niet ziet, en dan is het lastig om rekening mee te houden.
+Ik merk ook dat wanneer ik ontwerp vanuit her perspectief van iemand die slecht ziet, je ietsjes
+meer verplaats in diens schoenen, en dan vallen er opeens heel veel extra dingen op.
+
+Met welke beperking rekening houden vind je het meest lastig?
+Het is soms inderdaad lastig om rekening te houden met mensen die een visuele
+beperking ervaren, omdat wel invloed heeft op de vormgeving. Niet alleen met kleur maar ook met soorten
+tekstgrootte, afstand etc.
+
+Vind je dat je beperkt wordt in wat je kunt ontwerpen
+Of heb je wellicht al manieren gevonden om vanuit een solide basis -
+die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je
+bezoekers dat goed vinden??
+Tot een bepaald punt word ik wel beperkt, vooral als ik graag iets uniek wil
+maken, het is nu door alle regels heel erg uniform en doorsnee, omdat je niet heel veel vrijheid
+hebt met de restricties. Ik kan zeker nog steeds wel uniek ontwerpen maar het is wat lastiger.
+
+Naast nadelen moet ik bekennen dat het met wel helpt met dingen waar je eigenlijk niet vaker over nadenkt,
+zoals expressief schrijven zonder het gebruik van visuele metaforen. Hiermee bedoel ik: in plaats van
+schrijven over een sombere dame met een blauwe trui, schrijvenn over een sombere dame met een trui zo diep blauw
+dat het haar verdriet weerspiegelde.
+
 ### Vrijdag 4 December
 
 We zijn deze les begonen met een HTML validator test. Ik was dus aan het coderen dus de errors die ik moest verbeteren hadden daar mee te maken.
-Een probleem was dat er een tag ontbrak in een Article tag. dit heb ik verbeterd totdat er geen fouten meer waren. Omdat ik nog bezig ben, en niet helemaal klaar. Ik zal deze test nog een keer runnen als ik meer code heb.
+Een probleem was dat er een tag ontbrak in een Article tag. dit heb ik verbeterd totdat er geen fouten meer waren. Omdat ik nog bezig ben,
+en niet helemaal klaar. Ik zal deze test nog een keer runnen als ik meer code heb.
 
 ![html-testen-op-bruibaarheid](readme-images/CMD6_2Htmlchecker.png)
 
 Ik heb ook kort gewerkt aan het aanpassen de code zodat het iets logischer is voor de beoordelingsgesprekken.
 
 **feedback gesprek Vasilis**
-Beperk de stsappn voor jezelf en werk in kleinerer iteraties, werk ook met andere gemotiveerde zodat je betere dingen kan bereiken.
+Beperk de stappen voor jezelf en werk in kleinerer iteraties, werk ook met andere gemotiveerde zodat je betere dingen kan bereiken.
 werk met mains ipv divs, en werk in articles. Werk van klein naar groot maar doe dat ook letterlijk. Werk het uit tot je tevreden bent.
 
 **feedback gesprek Barbara**
@@ -17,6 +82,13 @@ Ik heb een nieuwe schets gemaakt voor mijn vormgeving, omdat ik niet tevreden wa
 De website is responsive, maar verder heb ik ook nagedacht over hoe de grote versie er uit zou zien. Ik had bedacht om een het zijwaarts uit te lijnen. Ook heb ik mijn idee van de nav besproken waarin je makkelijk van vorige naar volgende kan gaan die je volgt tijdens het lezen op de website.
 Barbara stelde ook voor om horizontaal te scrollen. ik stelde toen voor om een horizontale layout te doen, maar om alsnog door te klikken via de nav.
 ze was groot fan van mijn concept.
+
+Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?
+HTML validatie is kijken of er foutjes of problemen zijn met de geschreven code. Deze oplossen zorgt ervoor dat de website beter bruikbaar is voor de website, maar ook voor mensen met een functie beperking.
+Welke dingen vielen je op?
+Ik had gelukkig maar een foutje waarbij ik een haakje verkeerd tagde, maar dat was snel opgelost.
+Welke feedback heb je ontvangen tijdens het gesprek met je docenten?
+zie hierboven.
 
 ![Opzet-schetsen-Barbara](readme-images/CMD6-2Barbaraschetsen.HEIC)
 
