@@ -242,6 +242,10 @@ body {
   }
 
   nav {
+    button:hover {
+      outline: 0.2em solid #cae7e5;
+      outline-offset: 0.2em;
+    }
     grid-area: nav;
   }
 
