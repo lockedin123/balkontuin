@@ -20,8 +20,11 @@
 
   <body>
     <header>
-      <h1>Digital garden van Mattijs</h1>
-    </header>
+      <h1>De Tijdlijn Gallerij</h1>
+      <p>Mattijs Huis</p>
+   </header>
+
+    <a href="#main" class="skip">Ga direct naar de hoofd inhoud.</a>
 
     <nav class="menu">
       <a href="#">📹</a>
@@ -31,16 +34,19 @@
       <a href="#">🔳</a>
     </nav>
 
-    <main>
+
+    <main id="main">
       <article>
         <img
           src="images/CMD6Freddylucia.jpg"
-          alt="GTA 6 Meme, met een bange Freddy Fazbear"
+          alt="Een GTA 6 Meme van instagram met een foto van een doodsbange Freddy Fazbear, meteen engelse tekst vertaald naar nederlands 
+          wanneer je vergeet om 20 extra dollar te betalen voor gta 6, waardoor lucia je vervolgens alleen 
+          halve knuffels geeft en alleen met haar mannelijke vrienden rond hangt "
         />
       </article>
 
       <article>
-        <h2>GTA6 Ultimate edition vs Real Life</h2>
+        <h2 lang="en">GTA6 Ultimate edition vs Real Life</h2>
         <p>GTA 6, Popcultuur, Politiek, "In real life"</p>
         <p>
           <b> Instagram November 2026.</b><br />
@@ -55,15 +61,17 @@
       </article>
 
       <article>
-        <h2>wat wilt de artiest vertellen?</h2>
-        <p>
+        <h2>Wat wilt de artiest vertellen?</h2>
+          <p>
           November 2026 neemt veel met zich mee. Veel mensen hebben het lastig
           door de inflatie en zullen spreken van een economische recessie. Beide
           kanten van het politieke spectrum kunnen het eens zijn over één ding:
           onze leefsituatie is allesbehalve ideaal. De boodschappen zijn
           onbetaalbaar geworden, maar producten blijven steeds duurder worden.
           Dit werk speelt in op de financiële onzekerheid van deze koude periode
-          aan het einde van het jaar. <br />
+          aan het einde van het jaar.
+         </p>
+         <p>
           November is ook de maand van een nieuwe installering van Grand Theft
           Auto 6, die ook een duurdere premium versie met zich meebrengt. De
           artiest vreest dat zonder de premium versie je genegeerd zult worden
@@ -71,7 +79,7 @@
           op onzekerheden in het echte leven van de artiest, van eenzaamheid tot
           moeite met contact. Dit speelt ook in op de bekende incelmotieven van
           het internet.
-          <br />
+        </p>
           De vormgeving van dit werk is belangrijk. De gezichtsuitdrukking van
           Freddy Fazbear, het figuur op de foto, brengt het werk samen. Zijn
           vervreemde, vermoeide en angstige blik nodigt uit tot interpretatie en
@@ -117,8 +125,18 @@
             Email adres
             <input type="email" name="email" required />
           </label>
-          Jouw bericht.
-          <textarea name="message" required></textarea>
+          <label
+            >Jouw bericht.
+
+            <textarea
+              minlength="10"
+              maxlength="40"
+              rows="4"
+              cols="40"
+              name="message"
+              required
+            ></textarea>
+          </label>
         </fieldset>
       </form>
 
@@ -137,3 +155,20 @@
     </footer>
   </body>
 </html>
+
+
+  <form>
+    <label>
+      <input type="radio" name="theme" value="auto-theme" checked>
+        auto
+      </label>
+    <label>
+      <input type="radio" name="theme" value="light-theme">
+        licht
+    </label>
+      <label>
+        <input type="radio" name="theme" value="dark-theme">
+         donker
+      </label>
+    </form>
+    

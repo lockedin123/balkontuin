@@ -16,62 +16,158 @@
 html {
   color-scheme: light dark;
 
-  --background: light-dark(#e6e6f0, #0d212e);
-  --color: light-dark(#c1f5ec, #0d212e);
+  --primair: light-dark(#d9e7ea, #0b1b29);
+  --topside: light-dark(#0b1b29, #d9e7ea);
+  --secondair: light-dark(#d9e7ea, #0b1b29);
+  --formbg: light-dark(#176ca5, #d9e7ea);
+  --formfg: light-dark(#d9e7ea, #176ca5);
+  --hyperlink: #004fed;
 
-  --background-button: light-dark(#3a5bc9, #3a5bc9);
-  --color-button: light-dark(#c1f5ec, #0d212e);
+  --color: light-dark(var(--topside));
+  --backrgound: var(--primair);
+  --outline-link: var(--hyperlink);
+  --color-button: var(--hyperlink);
+  --outline-button: var(--hyperlink);
+
+  --color-link: scroll-padding-top: 6em;
+}
+
+body > a:nth-last-of-type(1) {
+  position: fixed;
+  z-index: 2;
+  top: 0em;
+  left: -999em;
+
+  &:focus {
+    left: 0em;
+  }
 }
 
 /**************************
 * MARK: Algemene Styling
 **************************/
 
-.top {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  min-height: 30%;
+::selection {
+  background-color: var(--hyperlink);
 }
-
-/* .titel {
-  padding: 1em;
-  display: flex;
-  flex-direction: column;
-} */
-
-/* *,
-*::after,
-*::before {
-  box-sizing: border-box;
-} */
 
 img {
   max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
 }
 /* 
-.menu {
-  grid-column: 1 / -1;
-  justify-self: center;
-  background-color: #c1c3c9;
-  border: 8px solid #3a5bc9;
-  padding: 1em;
-  justify-content: center;
-  margin: 0.5rem auto;
-  width: fit-content;
-  display: flex;
-  justify-content: center;
-  gap: 3em;
+@media (prefers-reduced-motion: no-preference) {
+  scroll-behavior: smooth;
 } */
+
+p {
+  max-width: 70ch;
+}
+
+html:has([value="light-theme"]:checked) {
+  color-scheme: light;
+}
+
+html:has([value="dark-theme"]:checked) {
+  color-scheme: dark;
+}
+
+/**************************
+* MARK: Header
+**************************/
+
+nav {
+  padding-bottom: 2em;
+}
+
+/**************************
+* MARK: Footer
+**************************/
+
+footer {
+  form {
+    display: flex;
+    max-width: 80em;
+    place-items: center;
+  }
+
+  label {
+    display: grid;
+    gap: 0.8em;
+    margin-block-end: 1em;
+  }
+
+  label:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: baseline;
+  }
+  textarea {
+    /* display: flex; */
+    field-sizing: content;
+    min-height: 10lh;
+    padding: 1em;
+    caret-color: #e6e8f1;
+    border: 1px solid var(--hyperlink);
+    max-width: 100%;
+  }
+  input,
+  textarea {
+    font: inherit;
+  }
+  fieldset {
+    border: none;
+    padding: 1em;
+    background: var(--formfg);
+    margin-block-end: 1em;
+  }
+  legend {
+    background: inherit;
+    width: 100%;
+    margin: 0 -1em;
+    padding: 0.5em 1em 0;
+    font-weight: bold;
+  }
+
+  input:focus,
+  textarea:focus,
+  button:focus {
+    outline: 0.2em solid var(--hyperlink);
+    outline-offset: 0.2em;
+  }
+  input:hover,
+  textarea:hover,
+  button:hover {
+    outline: 0.2em solid #cae7e5;
+    outline-offset: 0.2em;
+  }
+
+  button {
+    padding: 0.25em 0.5em;
+
+    appearance: none;
+    border: none;
+    font: inherit;
+  }
+}
+
+/**************************
+* MARK: Main
+**************************/
 
 body {
   font-family: "Urbanist", system-ui;
-  background-color: var(--background);
+  background-color: var(--primair);
+  color: var(--topside);
 
   display: grid;
-  gap: 0.5em;
+  gap: 3em;
+  column-rule: 2px solid pink;
 
   height: 100dvh;
-  padding: 1em;
+  padding: 0em 2em 2em;
+  margin: 0;
 
   grid-template-rows: max-content max-content max-content 1fr 1fr max-content;
 
@@ -83,7 +179,7 @@ body {
     "arti"
     "footer";
 
-  @media (width > 26em) {
+  @media (width > 29em) {
     grid-template-columns: 1fr 1fr;
     grid-template-areas:
       "header header"
@@ -94,37 +190,55 @@ body {
   }
 
   @media (width > 40em) {
-    grid-template-columns: 1f 1f 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: max-content max-content 1fr max-content max-content;
+    padding-inline: 4em;
     grid-template-areas:
       "header header header"
       "nav    nav    nav"
-      "image  desc   nav"
-      "arti   arti.  arti"
-      "footer footer footer";
-  }
-  @media (width > 80em) {
-    grid-template-columns: 12em 1fr 12em;
-    grid-template-rows: max-content 1fr max-content;
-
-    grid-template-areas:
-      "header header header"
-      "nav    nav    nav"
-      "image  desc   desc"
-      "image  desc   desc"
+      "image  desc  desc"
       "arti   arti   arti"
       "footer footer footer";
   }
 
+  @media (width > 70em) {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: max-content max-content 1fr max-content;
+    padding-inline: 4em;
+    align-items: start;
+
+    grid-template-areas:
+      "header header header header header"
+      "nav    nav    nav    nav    nav"
+      "image  desc   .      arti   arti "
+      "footer footer footer footer footer";
+  }
   main {
     display: contents;
   }
 
   header {
+    background: var(--topside);
+    color: var(--primair);
     grid-area: header;
     position: sticky;
     top: 0;
     z-index: 10;
     backdrop-filter: blur(4px);
+    justify-content: space-between;
+    display: flex;
+    align-items: baseline;
+  }
+
+  header h1 {
+    font-size: clamp(1.5rem, 0.8871rem + 2.7242vw, 3rem);
+    padding-left: 0.25em;
+  }
+
+  header > p {
+    font-size: clamp(1.5rem, 1.0914rem + 1.8161vw, 2.5rem);
+    font-style: italic;
+    padding-right: 0.25em;
   }
 
   nav {
@@ -147,75 +261,6 @@ body {
     grid-area: footer;
   }
 }
-
-/**************************
-* MARK: Header
-**************************/
-
-header {
-}
-
-/**************************
-* MARK: Footer
-**************************/
-
-footer {
-  form {
-    max-width: 30em;
-  }
-
-  label {
-    display: grid;
-    gap: 0.25em;
-    margin-block-end: 1em;
-  }
-
-  label:has(input[type="checkbox"]) {
-    display: flex;
-    align-items: baseline;
-  }
-  textarea {
-    field-sizing: content;
-    min-height: 10lh;
-    padding: 1em;
-    caret-color: #e6e8f1;
-    border: 1px solid #2f5cd0;
-  }
-  input,
-  textarea {
-    font: inherit;
-  }
-  fieldset {
-    border: none;
-    padding: 1em;
-    background: #333;
-    margin-block-end: 1em;
-  }
-  legend {
-    background: inherit;
-    width: 100%;
-    margin: 0 -1em;
-    padding: 0.5em 1em 0;
-    font-weight: bold;
-  }
-
-  input:focus,
-  textarea:focus,
-  button:focus {
-    outline: 0.2em solid #2f5cd0;
-    outline-offset: 0.2em;
-  }
-  input:hover,
-  textarea:hover,
-  button:hover {
-    outline: 0.2em solid #cae7e5;
-    outline-offset: 0.2em;
-  }
-}
-
-/**************************
-* MARK: Main
-**************************/
 
 /**************************
 * MARK: Section ...

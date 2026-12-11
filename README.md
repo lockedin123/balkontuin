@@ -1,3 +1,24 @@
+### Vrijdag 10 december
+
+### Woensdag 9 December
+
+### Dinsdag 8 december
+
+Ik heb vandaag eindelijk mijn website succesvol schaalbaar gemaakt en doorgewerkt aan de vormgeving.
+Het was eventjes lastig, want het werkte niet allemaal mee. Op het allergrootste scherm had ik het probleem dat
+mijn foto niet werd aangesproken in de css, dus ook niet zichtbaar werd in het grote scherm. Ik heb hier een uur of twee moeten puzelen.
+uiteindelijk heb ik ai moeten gebruiken om achter mijn fout te komen. Naast wat gemiste spelfouten, was het hoofdprobleem
+
+main
+display: contents;
+
+In de code zetten, zonder dit stuk tekst kon de css niet de foto laten zien. Hierna werd het makkelijker om de website logisch schaalbaar te maken. Hiervoor heb ik ook een paar schetsen voor gemaakt in figma.
+
+![Schets-vd-website-in-volledig-scherm](readme-images/CMD6-2schets-figma-layout.png)
+![Schets-vd-website-in-ipad-scherm](readme-images/CMD6-2schets-figma-ipad-layout..png)
+
+Deze schetsen zijn puur bedoeld om het kunenn visualiseren, en niet perse een eind product. ik heb verder gewerkt aan de wcag testen en vooral ook het corrigeren van paar onderdelen waaronder ook de bijschriften.
+
 ### Maandag 7 December
 
 Aan het begin van de week zijn we begonnen met de tweede biweekly geek,
@@ -5,7 +26,7 @@ die ging over het handhaven van de wetgeving op het web. Wie beschermt ons namel
 We hebben gesproken over de Digital services act (DSA). We hebben zoals de eerste les wederom weer bijvragen bedacht
 en onderzoeksmethodes toegelicht. zie deze hieronder.
 
-![Bi-weekly-geek-Welke-vragen-hebben-we](readme-images/CMD6-2biweeklygeek1.JPG)
+![Bi-weekly-geek-welke-vragen-hebben-we](readme-images/CMD6-2biweeklygeek1.JPG)
 ![Bi-weekly-geek-Onderzoeksmethoden](readme-images/CMD6-2biweeklygeek2.JPG)
 
 We gingen toen weer testen op toegankelijkheid. Testen met een screenreader ging redelijk maar er zijn wel paar
